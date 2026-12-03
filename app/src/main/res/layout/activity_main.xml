@@ -73,7 +73,7 @@
         app:layout_constraintTop_toBottomOf="@+id/UsernameInput" />
 
     <Button
-        android:id="@+id/button"
+        android:id="@+id/LoginButton"
         android:layout_width="216dp"
         android:layout_height="66dp"
         android:backgroundTint="#011A60"

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".DashboardActivity">
+
+    <TextView
+        android:id="@+id/TitleText"
+        android:layout_width="412dp"
+        android:layout_height="63dp"
+        android:background="#011A60"
+        android:gravity="center"
+        android:text="NU Ordering System"
+        android:textAlignment="center"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/WelcomeText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="68dp"
+        android:text="Welcome, student!"
+        android:textAlignment="viewStart"
+        android:textColor="#011A5F"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.255"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/TitleText" />
+
+    <TextView
+        android:id="@+id/ChooseText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="52dp"
+        android:text="Choose your food:"
+        android:textAlignment="viewStart"
+        android:textColor="#011A5F"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.181"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/WelcomeText" />
+
+    <Button
+        android:id="@+id/Order1Button"
+        android:layout_width="217dp"
+        android:layout_height="69dp"
+        android:layout_marginTop="20dp"
+        android:autoText="false"
+        android:text="● Chicken - P99"
+        android:textAlignment="viewStart"
+        android:textColor="#011A5E"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:backgroundTint="#00000000"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.231"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ChooseText" />
+
+    <Button
+        android:id="@+id/Order2Button"
+        android:layout_width="217dp"
+        android:layout_height="69dp"
+        android:layout_marginTop="40dp"
+        android:autoText="false"
+        android:text="● Fries - P59"
+        android:textAlignment="viewStart"
+        android:textColor="#011A5E"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:backgroundTint="#00000000"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.231"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Order1Button" />
+
+    <Button
+        android:id="@+id/Order3Button"
+        android:layout_width="217dp"
+        android:layout_height="69dp"
+        android:layout_marginTop="32dp"
+        android:autoText="false"
+        android:backgroundTint="#00000000"
+        android:text="● Coke - P35"
+        android:textAlignment="viewStart"
+        android:textColor="#011A5E"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:cornerRadius="0dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.231"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Order2Button" />
+
+    <Button
+        android:id="@+id/ViewOrdButton"
+        android:layout_width="217dp"
+        android:layout_height="69dp"
+        android:layout_marginTop="40dp"
+        android:autoText="false"
+        android:text="VIEW ORDER"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:backgroundTint="#011A5F"
+        app:cornerRadius="24dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Order3Button"
+        app:layout_constraintVertical_bias="0.2" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
