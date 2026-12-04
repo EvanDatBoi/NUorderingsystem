@@ -67,7 +67,9 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.231"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/ChooseText" />
+        app:layout_constraintTop_toBottomOf="@+id/ChooseText"
+        app:strokeColor="#011A5F"
+        app:strokeWidth="2dp" />
 
     <Button
         android:id="@+id/Order2Button"
@@ -84,7 +86,9 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.231"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/Order1Button" />
+        app:layout_constraintTop_toBottomOf="@+id/Order1Button"
+        app:strokeColor="#011A5F"
+        app:strokeWidth="2dp" />
 
     <Button
         android:id="@+id/Order3Button"
@@ -98,11 +102,12 @@
         android:textColor="#011A5E"
         android:textSize="20sp"
         android:textStyle="bold"
-        app:cornerRadius="0dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.231"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/Order2Button" />
+        app:layout_constraintTop_toBottomOf="@+id/Order2Button"
+        app:strokeColor="#011A5F"
+        app:strokeWidth="2dp" />
 
     <Button
         android:id="@+id/ViewOrdButton"

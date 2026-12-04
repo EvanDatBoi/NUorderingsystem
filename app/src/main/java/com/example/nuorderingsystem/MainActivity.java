@@ -44,7 +44,8 @@ public class MainActivity extends AppCompatActivity {
                 Toast.makeText(MainActivity.this, "Login Successful!", Toast.LENGTH_SHORT).show();
 
                 Intent intent = new Intent(MainActivity.this, DashboardActivity.class);
-                startActivity(intent)
+                intent.putExtra("username", username);
+                startActivity(intent);
             } else {
                 Toast.makeText(MainActivity.this, "Invalid username or password!", Toast.LENGTH_SHORT).show();
             }
